@@ -174,8 +174,8 @@
             position: absolute;
             bottom: 30px;
             left: 30px;
-            width: 280px;
-            height: 210px;
+            width: 200px;
+            height: 150px;
             border: 1px solid rgba(212, 175, 55, 0.5);
             box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
             border-radius: 4px;
@@ -450,7 +450,7 @@
 
                 // 存储每个雪花的速度和摆动参数
                 velocities.push(
-                    Math.random() * 0.2 + 0.1, // fall speed
+                    Math.random() * 0.05 + 0.1, // fall speed
                     Math.random() * 0.05       // sway speed
                 );
             }
@@ -802,8 +802,8 @@
             // Adjust to get best available resolution if possible
             const constraints = {
                 video: {
-                    width: { ideal: 640 },
-                    height: { ideal: 480 },
+                    width: { ideal: 320 },
+                    height: { ideal: 240 },
                     frameRate: { ideal: 30 }
                 }
             };
